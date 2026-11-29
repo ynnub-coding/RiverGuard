@@ -4,6 +4,11 @@ This folder contains the project documentation for RiverGuard, an explainable ma
 
 See the project root [`README.md`](../README.md) for the overall project overview, architecture, technology stack, and development setup.
 
+## Course project planning
+
+- [`SDLC_PLANNING.md`](SDLC_PLANNING.md) — editable source for the filled CMSC 309 project plan, with the three named members, Kanban method, Oct 30–Nov 20 schedule, Gantt chart, WBS, resource histogram, risks, and estimated budget.
+- [`RiverGuard_SDLC_Planning.docx`](RiverGuard_SDLC_Planning.docx) — formatted Word submission generated from that Markdown source. Fill in the instructor name and verify the team’s schedule and cost assumptions before submission.
+
 ## Data and modelling
 
 - [`data-sources.md`](data-sources.md) — catalogue of every rainfall/flood source used, with coverage, units, licence, and limits; the gap table records what is still missing.
